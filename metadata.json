@@ -1,0 +1,5 @@
+{
+  "name": "Smart Expense Analysis Agent",
+  "description": "An AI-powered assistant for financial advisors to categorize and analyze credit card transactions.",
+  "requestFramePermissions": []
+}
